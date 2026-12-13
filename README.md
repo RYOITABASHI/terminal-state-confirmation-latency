@@ -13,7 +13,7 @@ results can be inspected and recomputed.
 - Version: 1.0.0
 - Date: 2026-12-13
 - Version DOI: 10.5281/zenodo.25153888
-- Concept DOI: [DOI-CONCEPT — to be inserted at publication]
+- Concept DOI: 10.5281/zenodo.25153887
 - Repository: https://github.com/RYOITABASHI/terminal-state-confirmation-latency
 
 ## Contents
