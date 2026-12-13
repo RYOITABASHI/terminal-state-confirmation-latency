@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="810" viewBox="0 0 980 810" font-family="Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="980" height="810" fill="white"/>
+<text x="490" y="34" font-size="17" font-weight="bold" text-anchor="middle">Figure 4. Staged latency as two parallel paths from T2 (schematic, log scale)</text>
+<text x="490" y="56" font-size="12.5" fill="#444" text-anchor="middle">Per-condition medians; T2 is the common origin for both paths. No T3&#8594;T4a arrow is drawn: the two paths run in parallel, not in sequence.</text>
+<line x1="170" y1="96" x2="820" y2="96" stroke="#999" stroke-width="1"/>
+<line x1="170" y1="90" x2="170" y2="102" stroke="#999" stroke-width="1"/>
+<text x="170" y="86" font-size="11" fill="#666" text-anchor="middle">0.1 s</text>
+<line x1="332.5" y1="90" x2="332.5" y2="102" stroke="#999" stroke-width="1"/>
+<text x="332.5" y="86" font-size="11" fill="#666" text-anchor="middle">1 s</text>
+<line x1="495" y1="90" x2="495" y2="102" stroke="#999" stroke-width="1"/>
+<text x="495" y="86" font-size="11" fill="#666" text-anchor="middle">10 s</text>
+<line x1="657.5" y1="90" x2="657.5" y2="102" stroke="#999" stroke-width="1"/>
+<text x="657.5" y="86" font-size="11" fill="#666" text-anchor="middle">100 s</text>
+<line x1="820" y1="90" x2="820" y2="102" stroke="#999" stroke-width="1"/>
+<text x="820" y="86" font-size="11" fill="#666" text-anchor="middle">1000 s</text>
+<text x="495" y="118" font-size="11" fill="#888" text-anchor="middle" font-style="italic">time since T2 (log scale, schematic positions)</text>
+<line x1="170" y1="70" x2="194" y2="70" stroke="#1a5fb4" stroke-width="3"/>
+<text x="200" y="74" font-size="11.5" fill="#222">Observation path: T2&#8594;T3 (terminal-state confirmation)</text>
+<line x1="170" y1="86" x2="194" y2="86" stroke="#c64600" stroke-width="3"/>
+<text x="200" y="90" font-size="11.5" fill="#222">Delivery/storage path: T2&#8594;T4a (persistent-storage confirmation)</text>
+<defs>
+<marker id="arrowBlue" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto" markerUnits="strokeWidth">
+<path d="M0,0 L6,3 L0,6 Z" fill="#1a5fb4"/></marker>
+<marker id="arrowOrange" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto" markerUnits="strokeWidth">
+<path d="M0,0 L6,3 L0,6 Z" fill="#c64600"/></marker>
+</defs>
+<text x="20" y="210" font-size="14" font-weight="bold" fill="#111">B2R</text>
+<circle cx="170" cy="205" r="5" fill="#111"/>
+<text x="170" y="161" font-size="11.5" fill="#111" text-anchor="middle">T2</text>
+<path d="M 170,205 Q 190,175 761.6,175" fill="none" stroke="#1a5fb4" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+<text x="769.6" y="165" font-size="12" fill="#1a5fb4" text-anchor="middle" font-weight="bold">T3&#8722;T2 = 489.8 s</text>
+<circle cx="769.6" cy="175" r="4" fill="#1a5fb4"/>
+<path d="M 170,205 Q 190,235 234.9,235" fill="none" stroke="#c64600" stroke-width="2.5" marker-end="url(#arrowOrange)"/>
+<text x="242.9" y="255" font-size="12" fill="#c64600" text-anchor="middle" font-weight="bold">T4a&#8722;T2 = 0.281 s</text>
+<circle cx="242.9" cy="235" r="4" fill="#c64600"/>
+<line x1="10" y1="280" x2="970" y2="280" stroke="#eee" stroke-width="1"/>
+<text x="20" y="360" font-size="14" font-weight="bold" fill="#111">B2B</text>
+<circle cx="170" cy="355" r="5" fill="#111"/>
+<text x="170" y="311" font-size="11.5" fill="#111" text-anchor="middle">T2</text>
+<path d="M 170,355 Q 190,325 513.5,325" fill="none" stroke="#1a5fb4" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+<text x="521.5" y="315" font-size="12" fill="#1a5fb4" text-anchor="middle" font-weight="bold">T3&#8722;T2 = 14.56 s</text>
+<circle cx="521.5" cy="325" r="4" fill="#1a5fb4"/>
+<path d="M 170,355 Q 190,385 239.8,385" fill="none" stroke="#c64600" stroke-width="2.5" marker-end="url(#arrowOrange)"/>
+<text x="247.8" y="405" font-size="12" fill="#c64600" text-anchor="middle" font-weight="bold">T4a&#8722;T2 = 0.301 s</text>
+<circle cx="247.8" cy="385" r="4" fill="#c64600"/>
+<line x1="10" y1="430" x2="970" y2="430" stroke="#eee" stroke-width="1"/>
+<text x="20" y="510" font-size="14" font-weight="bold" fill="#111">B3</text>
+<circle cx="170" cy="505" r="5" fill="#111"/>
+<text x="170" y="461" font-size="11.5" fill="#111" text-anchor="middle">T2</text>
+<path d="M 170,505 Q 190,475 257.0,475" fill="none" stroke="#1a5fb4" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+<text x="265.0" y="465" font-size="12" fill="#1a5fb4" text-anchor="middle" font-weight="bold">T3&#8722;T2 = 0.384 s</text>
+<circle cx="265.0" cy="475" r="4" fill="#1a5fb4"/>
+<path d="M 170,505 Q 190,535 237.9,535" fill="none" stroke="#c64600" stroke-width="2.5" marker-end="url(#arrowOrange)"/>
+<text x="245.9" y="555" font-size="12" fill="#c64600" text-anchor="middle" font-weight="bold">T4a&#8722;T2 = 0.293 s</text>
+<circle cx="245.9" cy="535" r="4" fill="#c64600"/>
+<rect x="20" y="600" width="940" height="130" fill="#f7f7f7" stroke="#ccc" stroke-width="1"/>
+<text x="34" y="626" font-size="11.5" fill="#222">T4a preceded T3 in 146 of 180 jobs. Population: all 180 submitted jobs (60 per condition); T3 and</text>
+<text x="34" y="646" font-size="11.5" fill="#222">T4a were observed for all 180 jobs, including the state 3-Q job (T4a&#8722;T2 = 0.264 s). T4b is out of</text>
+<text x="34" y="666" font-size="11.5" fill="#222">scope for these jobs (no conversation-scoped jobs), not missing. Both paths run in parallel on the</text>
+<text x="34" y="686" font-size="11.5" fill="#222">common substrate; there is no sequential T3&#8594;T4a segment.</text>
+</svg>

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "Quantifying Terminal-State Confirmation Latency under External Observation in Asynchronous LLM-Agent Collaboration: Design and Evaluation of a Persistent, Event-Driven Execution-Management Layer"
+authors:
+  - family-names: "Itabashi"
+    given-names: "Ryo"
+    affiliation: "Rebuild Factoryz Co., Ltd. (株式会社Rebuild Factoryz)"
+version: "1.0.0"
+date-released: "2026-12-13"
+doi: "10.5281/zenodo.25153888"
+url: "https://github.com/RYOITABASHI/terminal-state-confirmation-latency"
+repository-code: "https://github.com/RYOITABASHI/terminal-state-confirmation-latency"
+license: "CC-BY-4.0"
+abstract: >-
+  Asynchronous LLM agent systems act on the world and then wait, but their ability to learn that a unit of work has finished depends on how completion is observed. We study terminal-state confirmation delay — the interval between the moment a job's terminal state is first externally observable and the moment a supervising controller actually registers it — in an agent controller that pairs a persistent, event-driven execution layer with several observation mechanisms. The controller's design follows nine principles covering job persistence, idempotent execution, supervision with reconciliation, and failure isolation; a baseline measurement of an earlier, uninstrumented practice provides the motivating context. In a pre-registered controlled comparison (Experiment B; 180 slots over 12 tasks × 3 observation conditions × 5 repetitions), push-based notification confirmed terminal states sooner than 30-second polling on a common event-driven substrate: the restricted mean difference was −0.245 min (95% CI [−0.269, −0.220]). A post hoc decomposition shows that this difference is consistent with the polling interval's half-period geometry: 99.37% of the mean polling delay was phase wait, so the measured quantity is the residual confirmation delay after a completion event has been emitted, not the polling interval itself. Both mechanisms achieved 100% of completions within the 300-second target on eligible slots, against 31.7% for a 15-minute reference condition, and polling issued 197 status queries where push issued none. A sensitivity run at a 5-second base interval and a thinning analysis across derived intervals characterise how the residual delay scales with the polling interval. A second pre-registered experiment (Experiment C) injected 15 fault types across 19 condition cells (120 scored slots plus controls) into an isolated replica of the production topology: 78 of 95 fault slots recovered (group rates 23/40, 40/40 and 15/15), with all 17 failures concentrated in the fault group whose recovery depends on detecting a lost completion, and one recorded outcome was irreversibly lost. We report what the design does and does not establish, including the limits of a single-practice, single-substrate study, and release the protocol, registries, measurement code and aggregate data.
+keywords:
+  - "LLM agents"
+  - "execution management"
+  - "result retrieval"
+  - "design science research"
+  - "event-driven architecture"
+  - "acknowledgement"
+  - "single-case study"
