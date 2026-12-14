@@ -1,7 +1,7 @@
 # Quantifying Terminal-State Confirmation Latency under External Observation in Asynchronous LLM-Agent Collaboration: Design and Evaluation of a Persistent, Event-Driven Execution-Management Layer
 
 **Ryo Itabashi**
-Rebuild Factoryz Co., Ltd. (株式会社Rebuild Factoryz)
+Rebuild Factoryz Inc.
 
 This is an unreviewed technical paper (preprint). It has not been peer reviewed, and the assignment of a DOI does not imply peer review.
 
@@ -10,9 +10,9 @@ companion version). It contains the paper, its protocol and supplementary record
 aggregate data and registry definitions, and the measurement code, so that the reported
 results can be inspected and recomputed.
 
-- Version: 1.0.0
-- Date: 2026-12-13
-- Version DOI: 10.5281/zenodo.25153888
+- Version: 1.0.1
+- Date: 2026-12-14
+- Version DOI: 10.5281/zenodo.25181420
 - Concept DOI: 10.5281/zenodo.25153887
 - Repository: https://github.com/RYOITABASHI/terminal-state-confirmation-latency
 
@@ -53,3 +53,15 @@ released aggregates contain the values underlying every figure.
 ## Citation
 
 See `CITATION.cff`.
+
+## Version history
+
+- **1.0.1** — Correction of fact only. In 1.0.0, the Section 7 paragraph "Reproducibility,
+  current state" still carried its pre-release text and stated, in error, that third-party
+  reproduction was not yet possible and that release of the reproducibility package had not
+  been decided; the paragraph has been rewritten to describe the released state. Two
+  cross-references (Sections 4.1 and 9) that pointed to a planned online appendix have
+  likewise been corrected to the supplementary records of this repository, where the
+  material is in fact included. No claims, methods, data, results, numbers, figures, or
+  conclusions are changed. Version 1.0.0 remains available unchanged under its own DOI.
+- **1.0.0** (2026-12-13) — Initial public release.
